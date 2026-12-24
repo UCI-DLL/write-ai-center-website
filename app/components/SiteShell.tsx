@@ -17,7 +17,11 @@ export function SiteFooter() {
         <nav className="footer-links" aria-label="Footer navigation"><Link href="/about">About</Link><Link href="/research">Research</Link><Link href="/resources">Resources</Link><Link href="/people">People</Link><Link href="/contact">Contact</Link></nav>
       </div>
       <div className="footer-bottom">
-       <p className="footer-funding">This research was supported by the Institute of Education Sciences, U.S. Department of Education, through grant R305C260035 to the University of California, Irvine. The opinions expressed are those of the authors and do not represent views of the Institute or the U.S. Department of Education.</p>
+        <div className="footer-funding">
+          {/* eslint-disable-next-line @next/next/no-img-element -- Serve the supplied SVG directly. */}
+          <img src="/ies-logo.svg" alt="Institute of Education Sciences" width={200} height={47} />
+          <p>The research reported here was supported by the Institute of Education Sciences, U.S. Department of Education, through Grant R305C260035 to the Regents of the University of California. The opinions expressed are those of the authors and do not represent views of the Institute or the U.S. Department of Education.</p>
+        </div>
         <span>© {new Date().getFullYear()} WRITE AI Center</span>
       </div>
     </footer>

@@ -22,7 +22,8 @@ test("server-renders the WRITE AI homepage", async () => {
   assert.match(html, /Improving Writing Education in the Age of AI/);
   assert.match(html, /Explore our research/i);
   assert.match(html, /PapyrusAI/i);
-  assert.match(html, /grant R305C260035 to the University of California, Irvine/);
+  assert.match(html, /Grant R305C260035 to the Regents of the University of California/);
+  assert.match(html, /src="\/ies-logo\.svg" alt="Institute of Education Sciences"/);
   assert.doesNotMatch(html, /codex-preview|Your site is taking shape|react-loading-skeleton/i);
 });
 
